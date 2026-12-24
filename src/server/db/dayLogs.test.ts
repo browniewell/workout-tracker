@@ -1,9 +1,10 @@
 import { describe, it, expect } from "vitest";
-import { createTestDb } from "../server/db/testDb";
-import { loadDayLogs, type DayLog, type Workout } from "./dayLog";
-import { addWorkout } from "../server/db/workouts";
-import { setMarker } from "../server/db/dayMarkers";
-import { workouts } from "../server/db/schema";
+import { createTestDb } from "./testDb";
+import { type DayLog, type Workout } from "../../core/dayLog";
+import { loadDayLogs } from "./dayLogs";
+import { addWorkout } from "./workouts";
+import { setMarker } from "./dayMarkers";
+import { workouts } from "./schema";
 
 const baseLift: Workout = { type: "lift", durationMins: 20 };
 const today = "2026-11-19";
